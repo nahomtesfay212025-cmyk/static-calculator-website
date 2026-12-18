@@ -60,7 +60,7 @@ equalsButton.addEventListener("click", function () {
   }
   else if (operator === "/") {
   if (Number(display.value) === 0) {
-    display.value = "Error";
+    display.value = "It's indeterminate";
   } else {
     const result = Number(firstNumber) / Number(display.value);
     display.value = result;
